@@ -1,0 +1,47 @@
+/* Simple, responsive styles for the Contact Us page */
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#1e90ff;
+  --muted:#6b7280;
+  --radius:8px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Segoe UI, Roboto, Arial, sans-serif;
+  background:linear-gradient(180deg,var(--bg),#ffffff);
+  color:#111827;
+  padding:32px 16px;
+}
+.container{
+  max-width:720px;
+  margin:0 auto;
+  background:var(--card);
+  padding:28px;
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(16,24,40,0.06);
+}
+h1{margin-top:0;margin-bottom:12px}
+.field{margin-bottom:14px}
+label{display:block;font-weight:600;margin-bottom:6px}
+input[type="text"],input[type="email"],textarea{
+  width:100%;
+  padding:10px 12px;
+  border:1px solid #e6e9ef;
+  border-radius:6px;
+  font-size:14px;
+}
+textarea{resize:vertical}
+.actions{margin-top:8px}
+button{background:var(--accent);color:white;border:0;padding:10px 14px;border-radius:6px;font-weight:600;cursor:pointer}
+button[disabled]{opacity:.6;cursor:not-allowed}
+.error{color:#b91c1c;font-size:13px;display:block;height:16px;margin-top:6px}
+.response{margin-top:12px;padding:10px;border-radius:6px}
+.response.success{background:#ecfdf5;color:#065f46;border:1px solid #bbf7d0}
+.response.error{background:#fff1f2;color:#991b1b;border:1px solid #fecaca}
+.note{color:var(--muted);font-size:13px;margin-top:16px}
+
+@media (max-width:520px){
+  .container{padding:18px}
+}
